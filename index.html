@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+	<style>
+			body 
+			{
+				margin: 0;
+				height: 100vh;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				font-family: Arial, sans-serif;
+				background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #f6d365);
+				background-size: 400% 400%;
+				animation: gradientMove 10s ease infinite;
+			}
+
+			@keyframes gradientMove 
+			{
+				0% { background-position: 0% 50%; }
+				50% { background-position: 100% 50%; }
+				100% { background-position: 0% 50%; }
+			}
+
+			form 
+			{
+				background: rgba(255, 255, 255, 0.25);
+				backdrop-filter: blur(12px);
+				padding: 40px;
+				border-radius: 20px;
+				box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+				text-align: center;
+				width: 280px;
+			}
+
+			h2 
+			{
+				margin-bottom: 20px;
+				color: #5a3e36;
+			}
+
+			input
+			{
+				width: 100%;
+				padding: 12px;
+				margin: 10px 0;
+				border-radius: 25px;
+				border: none;
+				outline: none;
+			}
+
+			input[type="submit"]
+			{
+				background: linear-gradient(to right, #ff758c, #ffb199);
+				color: white;
+				font-weight: bold;
+				cursor: pointer;
+				transition: 0.3s;
+			}
+
+			input[type="submit"]:hover 
+			{
+				transform: scale(1.05);
+			}
+
+    </style>
+</head>
+<body>
+
+    <form>
+        <h2>Login</h2>
+        <input type="text" placeholder="Enter username">
+        <input type="password" placeholder="Enter password">
+        <input type="submit" value="Login">
+    </form>
+
+</body>
+</html>
